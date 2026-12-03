@@ -27,12 +27,10 @@ Las prácticas se realizan sobre Linux. Los distintos entornos disponibles (orde
 | 7 | IPC: colas de mensajes | [`ipc-colas-de-mensajes`](TEORIA/ipc-colas-de-mensajes/) |
 | 8 | Gestión de memoria | [`gestion-de-memoria`](TEORIA/gestion-de-memoria/) |
 | 9 | Concurrencia y sincronización | [`concurrencia-y-sincronizacion`](TEORIA/concurrencia-y-sincronizacion/) |
-<!-- 
 | 10 | Memoria compartida y mutex | [`memoria-compartida-y-mutex`](TEORIA/memoria-compartida-y-mutex/) |
-| 11 | Dispositivos de E/S | [`dispositivos-de-es`](TEORIA/dispositivos-de-es/) |
-| 12 | Sistemas de ficheros | [`sistemas-de-ficheros`](TEORIA/sistemas-de-ficheros/) |
-| 13 | GUI | [`gui`](TEORIA/gui/) |
--->
+| 11 | Sistemas de ficheros | [`sistemas-de-ficheros`](TEORIA/sistemas-de-ficheros/) |
+| 12 | Dispositivos de E/S | [`dispositivos-de-es`](TEORIA/dispositivos-de-es/) |
+
 
 ## Prácticas
 

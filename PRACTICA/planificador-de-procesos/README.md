@@ -393,4 +393,6 @@ Cambiar a que el planificador hace: sigcont(hijo), usleep, sigstop(hijo), waitpi
 de cola.h no les mola nada COLA_FOR_EACH que es una macro para iterar por la cola. Quizás lo maś sencillo sería usar una cola de mensajes para mantener los procesos listos
 
 El X11 está en los ordenadores de clase, pero dar otros commandos alternativos que no necesiten librerías extra (¿pueden abrir ventanas? - con que commando instalar X11-dev)
+
+Quitar mandel y buda de los procesos interactivos ya que tb están como urgentes y se confunden. Comando para ver procesos ps u, top -u alumno y ver qué están haciendo los procesos.
 -->
